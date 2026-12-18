@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { Logomark } from '@/components/logomark';
 import { GOVERNANCE_URL } from '@/lib/github/constants';
-import { spotlightsRoute } from '@/lib/shared';
+import { brandRoute, spotlightsRoute } from '@/lib/shared';
 
 const COLUMNS = [
   {
@@ -25,6 +25,7 @@ const COLUMNS = [
       { label: 'Portal', href: 'https://portal.intuition.systems', external: true },
       { label: 'Explorer', href: 'https://explorer.intuition.systems', external: true },
       { label: 'System Status', href: 'https://status.intuition.systems', external: true },
+      { label: 'Brand', href: brandRoute },
     ],
   },
 ] as const;

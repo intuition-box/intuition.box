@@ -2,7 +2,7 @@ import type { MetadataRoute } from 'next';
 import { source } from '@/lib/source';
 import { blogSource } from '@/lib/blog-source';
 import { getPublishedSpotlights } from '@/lib/spotlights-source';
-import { siteUrl } from '@/lib/shared';
+import { siteUrl, brandRoute } from '@/lib/shared';
 
 const STATIC_ROUTES = [
   '',
@@ -11,6 +11,7 @@ const STATIC_ROUTES = [
   '/missions',
   '/spotlights',
   '/ecosystem',
+  brandRoute,
 ] as const;
 
 export default function sitemap(): MetadataRoute.Sitemap {
