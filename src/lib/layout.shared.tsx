@@ -1,7 +1,6 @@
 import type { BaseLayoutProps } from 'fumadocs-ui/layouts/shared';
 import { SearchTrigger } from 'fumadocs-ui/layouts/shared/slots/search-trigger';
 import {
-  daoUrl,
   discordUrl,
   ecosystemRoute,
   gitConfig,
@@ -24,7 +23,6 @@ export function baseOptions(): BaseLayoutProps {
       { text: 'Learn', url: '/learn', active: 'nested-url' },
       { text: 'Docs', url: '/docs', active: 'nested-url' },
       { text: 'Ecosystem', url: ecosystemRoute, active: 'nested-url' },
-      { text: 'DAO', url: daoUrl, external: true },
       {
         type: 'icon',
         text: 'Discord',
