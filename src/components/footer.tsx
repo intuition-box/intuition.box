@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { Logomark } from '@/components/logomark';
 import { GOVERNANCE_URL } from '@/lib/github/constants';
-import { spotlightsRoute } from '@/lib/shared';
+import { daoUrl, spotlightsRoute } from '@/lib/shared';
 
 const COLUMNS = [
   {
@@ -16,6 +16,7 @@ const COLUMNS = [
     title: 'Community',
     links: [
       { label: 'Governance', href: GOVERNANCE_URL, external: true },
+      { label: 'DAO', href: daoUrl, external: true },
       { label: 'Spotlights', href: spotlightsRoute },
     ],
   },
