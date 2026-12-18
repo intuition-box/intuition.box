@@ -10,7 +10,8 @@ export const blogRoute = '/blog';
 export const spotlightsRoute = '/spotlights';
 export const ecosystemRoute = '/ecosystem';
 
-export const discordUrl = 'https://discord.gg/0xintuition';
+export const discordUrl = 'https://discord.com/invite/mDx6tYStDj';
+export const daoUrl = 'https://dao.intuition.box/';
 export const twitterUrl = 'https://x.com/intuition_box';
 export const calendarSubscribeUrl =
   'https://calendar.google.com/calendar/u/0?cid=Y180Y2U4YzUyZmFiOGUzYzQ1NjA0YTM0YjZkNjFhM2M4NTI5OWE3MzgwNmJkZWIxZjI2MWIxZGVlZmEyMGUyN2IyQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20';
